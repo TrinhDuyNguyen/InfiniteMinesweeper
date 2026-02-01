@@ -55,6 +55,10 @@ This project is to help me get used to GUI programming with _Qt/QML_.
 - No-guessing mine generation
 - Automatic solving
 
+## License
+
+[MIT License](LICENSE.md)
+
 ## Attribution
 
 Logo:
